@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>TIC 7ème - Programme Officiel RDC</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="app">
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">
+                <span class="logo-icon">💻</span>
+                <h2>TIC 7ème</h2>
+                <span class="program-badge">Programme Officiel RDC</span>
+            </div>
+            <button class="close-sidebar" id="closeSidebarBtn">✕</button>
+        </div>
+
+        <nav class="sidebar-nav">
+            <button class="nav-btn active" data-page="home"><i class="fas fa-home"></i> Accueil</button>
+            <button class="nav-btn" data-page="lessons"><i class="fas fa-book"></i> Leçons</button>
+            <button class="nav-btn" data-page="animations"><i class="fas fa-gamepad"></i> Quiz Animés</button>
+            <button class="nav-btn" data-page="quiz"><i class="fas fa-question-circle"></i> Quiz classique</button>
+            <button class="nav-btn" data-page="videos"><i class="fas fa-video"></i> Vidéos</button>
+            <button class="nav-btn" data-page="favorites"><i class="fas fa-heart"></i> Favoris</button>
+            <button class="nav-btn" data-page="progress"><i class="fas fa-chart-line"></i> Progression</button>
+            <button class="nav-btn" data-page="certificate"><i class="fas fa-award"></i> Certificat</button>
+        </nav>
+
+        <div class="sidebar-footer">
+            <div class="dropdown">
+                <button class="dropdown-btn" id="docsDropdown">
+                    <i class="fas fa-folder-open"></i> Documents officiels
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="dropdown-content" id="docsList"></div>
+            </div>
+            <div class="dropdown">
+                <button class="dropdown-btn" id="booksDropdown">
+                    <i class="fas fa-book"></i> Livres utilisés
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+                <div class="dropdown-content" id="booksList"></div>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <div class="top-bar">
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            <div class="search-bar">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Rechercher une lecon...">
+            </div>
+            <button id="themeToggle" class="theme-btn">🌙</button>
+        </div>
+
+        <div class="page-container">
+            <div id="homePage" class="page active">
+                <div class="welcome-card">
+                    <h1>PROGRAMME OFFICIEL TIC - 7eme annee</h1>
+                    <p>Republique Democratique du Congo - Ministere de l'Enseignement</p>
+                </div>
+                <div class="stats-grid" id="statsContainer"></div>
+                <div class="section-header">
+                    <h2 class="section-title">Les 12 modules du programme</h2>
+                    <button id="viewAllLessonsBtn" class="view-all-btn">Voir toutes les lecons →</button>
+                </div>
+                <div id="allLessons" class="lessons-grid"></div>
+            </div>
+
+            <div id="lessonsPage" class="page">
+                <h2 class="section-title">Programme TIC - 7eme annee</h2>
+                <div id="lessonsList" class="lessons-grid"></div>
+            </div>
+
+            <div id="animationsPage" class="page">
+                <h2 class="section-title">Quiz Animes - 12 modules interactifs</h2>
+                <p class="page-subtitle">Apprenez en jouant avec des animations realistes</p>
+                <div class="modules-grid" id="animationsGrid"></div>
+                <div id="animationDetail" style="display: none;"></div>
+            </div>
+
+            <div id="quizPage" class="page">
+                <h2 class="section-title">Quiz classique</h2>
+                <p class="page-subtitle">Testez vos connaissances avec 60 questions</p>
+                <div id="quizLessonsList" class="lessons-grid"></div>
+                <div id="quizArea" style="display: none;"></div>
+            </div>
+
+            <div id="videosPage" class="page">
+                <h2 class="section-title">Videos explicatives</h2>
+                <div id="videosList" class="videos-grid"></div>
+            </div>
+
+            <div id="favoritesPage" class="page">
+                <h2 class="section-title">Mes lecons favorites</h2>
+                <div id="favoritesList" class="lessons-grid"></div>
+            </div>
+
+            <div id="progressPage" class="page">
+                <div id="progressContainer"></div>
+            </div>
+
+            <div id="certificatePage" class="page">
+                <h2 class="section-title">Mon certificat</h2>
+                <div id="certificateContainer"></div>
+            </div>
+        </div>
+    </main>
+</div>
+
+<div id="lessonModal" class="modal">
+    <div class="modal-content">
+        <div class="modal-header">
+            <h2 id="modalTitle"></h2>
+            <button class="close-modal" id="closeModalBtn">&times;</button>
+        </div>
+        <div id="modalBody"></div>
+        <div class="modal-footer">
+            <button id="modalFavoriteBtn" class="btn-secondary">Favoris</button>
+            <button id="modalAnimationBtn" class="btn-primary">Quiz anime</button>
+            <button id="modalQuizBtn" class="btn-primary">Quiz classique</button>
+            <button id="modalCompleteBtn" class="btn-success">Terminer</button>
+        </div>
+    </div>
+</div>
+
+<script src="js/lessons.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/animations.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

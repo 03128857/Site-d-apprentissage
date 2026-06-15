@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "code": "MTIC 1.1",
+    "title": "Concepts generaux de l'informatique",
+    "description": "L'informatique est la science du traitement automatique de l'information.",
+    "image_url": "assets/images/lecon1.jpg",
+    "video_url": "https://www.youtube.com/embed/h8GKlP7Klb8",
+    "details": "Qu'est-ce que l'informatique ?\nC'est la science qui etudie le traitement automatique de l'information.\n\nL'ordinateur :\nUne machine electronique capable de traiter des donnees.\n\nTerminologie :\n- HARDWARE : composants materiels\n- SOFTWARE : programmes et logiciels\n\nImportance :\n- Communication\n- Travail\n- Education\n- Divertissement",
+    "vocabulary": "informatique,ordinateur,hardware,software,donnee"
+  },
+  {
+    "id": 2,
+    "code": "MTIC 1.2",
+    "title": "Presentation de l'ordinateur",
+    "description": "L'ordinateur est compose de plusieurs parties qui travaillent ensemble.",
+    "image_url": "assets/images/lecon2.jpg",
+    "video_url": "https://www.youtube.com/embed/vgiD6EPXt0Y",
+    "details": "Les 3 grandes parties :\n1. L'unite centrale (le cerveau)\n2. Les peripheriques d'entree\n3. Les peripheriques de sortie\n\nA l'interieur :\n- Processeur\n- RAM\n- Disque dur\n- Carte mere",
+    "vocabulary": "unite centrale,processeur,RAM,disque dur,carte mere"
+  },
+  {
+    "id": 3,
+    "code": "MTIC 1.3",
+    "title": "Les peripheriques de base",
+    "description": "Les peripheriques sont des appareils branches a l'ordinateur.",
+    "image_url": "assets/images/lecon3.jpg",
+    "video_url": "https://www.youtube.com/embed/oRL1TdYHqfo",
+    "details": "Peripheriques d'ENTREE :\n- Clavier, souris, micro, webcam\n\nPeripheriques de SORTIE :\n- Ecran, imprimante, haut-parleurs",
+    "vocabulary": "peripherique,entree,sortie,USB,HDMI"
+  },
+  {
+    "id": 4,
+    "code": "MTIC 1.4",
+    "title": "Fondamentaux de Windows",
+    "description": "Windows est un systeme d'exploitation.",
+    "image_url": "assets/images/lecon4.jpg",
+    "video_url": "https://www.youtube.com/embed/jvL8jUglStA",
+    "details": "Elements :\n- Bureau\n- Barre des taches\n- Menu Demarrer\n- Icones\n\nActions :\n- Allumer\n- Eteindre\n- Ouvrir un programme",
+    "vocabulary": "Windows,bureau,barre des taches,menu demarrer,icone"
+  },
+  {
+    "id": 5,
+    "code": "MTIC 1.5",
+    "title": "Fichiers et repertoires",
+    "description": "Organiser ses documents sur l'ordinateur.",
+    "image_url": "assets/images/lecon5.jpg",
+    "video_url": "https://www.youtube.com/embed/R0Ln6EXy-x0",
+    "details": "Fichier : information enregistree\nTypes : .txt, .jpg, .mp3, .pdf\nDossier : espace pour ranger des fichiers",
+    "vocabulary": "fichier,dossier,repertoire,extension"
+  },
+  {
+    "id": 6,
+    "code": "MTIC 1.6",
+    "title": "Apercu et utilisation de l'Internet",
+    "description": "Decouvrir le reseau Internet.",
+    "image_url": "assets/images/lecon6.jpg",
+    "video_url": "https://www.youtube.com/embed/-2TDDyjClBI",
+    "details": "Internet : reseau mondial\nServices : web, email, streaming\nConnexion : Wi-Fi, Ethernet, 4G",
+    "vocabulary": "internet,web,wi-fi,reseau"
+  },
+  {
+    "id": 7,
+    "code": "MTIC 1.7",
+    "title": "Sites Internet et categories",
+    "description": "Naviguer sur le web en securite.",
+    "image_url": "assets/images/lecon7.jpg",
+    "video_url": "https://www.youtube.com/embed/miiqZ9sBw-k",
+    "details": "Types : educatifs, actualites, recherche, reseaux sociaux\nSecurite : cadenas, ne pas donner ses infos",
+    "vocabulary": "site web,URL,cadenas,securite"
+  },
+  {
+    "id": 8,
+    "code": "MTIC 1.8",
+    "title": "Navigateurs et moteurs de recherche",
+    "description": "Utiliser les outils pour trouver des informations.",
+    "image_url": "assets/images/lecon8.jpg",
+    "video_url": "https://www.youtube.com/embed/z5COBefoRTs",
+    "details": "Navigateurs : Chrome, Firefox, Edge\nMoteurs : Google, Bing\nCreation de groupe sur reseau social",
+    "vocabulary": "navigateur,moteur de recherche,Google"
+  },
+  {
+    "id": 9,
+    "code": "MTIC 1.9",
+    "title": "Messagerie electronique",
+    "description": "Envoyer et recevoir des e-mails.",
+    "image_url": "assets/images/lecon9.jpg",
+    "video_url": "https://www.youtube.com/embed/MG8PJxiz_hI",
+    "details": "E-mail : message electronique\nStructure : destinataire, objet, message\nCreation de compte Gmail",
+    "vocabulary": "e-mail,messagerie,destinataire,objet"
+  },
+  {
+    "id": 10,
+    "code": "MTIC 1.10",
+    "title": "Les pieces jointes",
+    "description": "Envoyer et recevoir des fichiers.",
+    "image_url": "assets/images/lecon10.jpg",
+    "video_url": "https://www.youtube.com/embed/Bl0-nr4Gufo",
+    "details": "Piece jointe : fichier attache\nPrecautions : ne pas ouvrir si expediteur inconnu\nScanner et envoi de documents",
+    "vocabulary": "piece jointe,virus,antivirus"
+  },
+  {
+    "id": 11,
+    "code": "MTIC 1.11",
+    "title": "Apercu et notions de MS Word",
+    "description": "Decouvrir le traitement de texte.",
+    "image_url": "assets/images/lecon11.jpg",
+    "video_url": "https://www.youtube.com/embed/SfwJV9nCseU",
+    "details": "Qu'est-ce que Word ?\nInterface : ruban, zone de texte, curseur\nRaccourcis : Ctrl+S, Ctrl+C, Ctrl+V",
+    "vocabulary": "Microsoft Word,traitement de texte,ruban"
+  },
+  {
+    "id": 12,
+    "code": "MTIC 1.12",
+    "title": "Traitement de texte avec MS Word",
+    "description": "Mettre en forme un texte.",
+    "image_url": "assets/images/lecon12.jpg",
+    "video_url": "https://www.youtube.com/embed/iK3c61htbTs?list=PLgr3TNjiLvHTti8vyOGJ_BDK0c-AGPIwL",
+    "details": "Mise en forme : gras, italique, souligne\nAlignement, police, taille\nRechercher et remplacer",
+    "vocabulary": "gras,italique,souligne,police,taille,alignement"
+  }
+]
